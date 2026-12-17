@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE CHEESE CELLAR — bank $720 safe, or carry x1.75 = $1,260</title>
+<link rel="stylesheet" href="css/cellar.css">
+</head>
+<body>
+<main id="stage">
+<canvas id="game" width="1024" height="640"></canvas>
+<p id="hint">WASD / arrows move &middot; Shift dash &middot; Space wait in shade &middot;
+Q crumb lure -$25 &middot; F bell muffler -$75 &middot; E flour veil -$90 &middot;
+B bank at the mouse hole &middot; R retry &middot; click throws a crumb</p>
+</main>
+<script src="js/core/rng.js"></script>
+<script src="js/core/math2d.js"></script>
+<script src="js/core/clock.js"></script>
+<script src="js/core/input.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/core/storage.js"></script>
+<script src="js/data/rounds.js"></script>
+<script src="js/data/cellar-names.js"></script>
+<script src="js/data/cover-kinds-a.js"></script>
+<script src="js/data/cover-kinds-b.js"></script>
+<script src="js/data/cover-kinds-c.js"></script>
+<script src="js/data/cover-kinds-d.js"></script>
+<script src="js/data/guard-kinds-a.js"></script>
+<script src="js/data/guard-kinds-b.js"></script>
+<script src="js/data/tools-data.js"></script>
+<script src="js/data/medals-data.js"></script>
+<script src="js/data/ledger-lines.js"></script>
+<script src="js/world/level-gen.js"></script>
+<script src="js/world/rooms.js"></script>
+<script src="js/world/patrols.js"></script>
+<script src="js/world/shade.js"></script>
+<script src="js/world/props.js"></script>
+<script src="js/world/exits.js"></script>
+<script src="js/world/cheese.js"></script>
+<script src="js/systems/detection.js"></script>
+<script src="js/systems/suspicion.js"></script>
+<script src="js/systems/alarm.js"></script>
+<script src="js/systems/noise.js"></script>
+<script src="js/systems/bank-carry.js"></script>
+<script src="js/systems/cat-memory.js"></script>
+<script src="js/systems/tools.js"></script>
+<script src="js/systems/recovery.js"></script>
+<script src="js/systems/streak.js"></script>
+<script src="js/systems/scoring.js"></script>
+<script src="js/systems/bot.js"></script>
+<script src="js/render/floor.js"></script>
+<script src="js/render/shelves.js"></script>
+<script src="js/render/barrels.js"></script>
+<script src="js/render/crates.js"></script>
+<script src="js/render/cheese-draw.js"></script>
+<script src="js/render/cat-draw.js"></script>
+<script src="js/render/mouse-draw.js"></script>
+<script src="js/render/cones.js"></script>
+<script src="js/render/shade-draw.js"></script>
+<script src="js/render/labels.js"></script>
+<script src="js/render/particles.js"></script>
+<script src="js/hud/header.js"></script>
+<script src="js/hud/rail-decide.js"></script>
+<script src="js/hud/rail-systems.js"></script>
+<script src="js/hud/roster.js"></script>
+<script src="js/hud/footer.js"></script>
+<script src="js/hud/pills.js"></script>
+<script src="js/hud/banner.js"></script>
+<script src="js/scenes/title.js"></script>
+<script src="js/scenes/codex.js"></script>
+<script src="js/scenes/campaign.js"></script>
+<script src="js/scenes/results.js"></script>
+<script src="js/scenes/help.js"></script>
+<script src="js/scenes/play.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
